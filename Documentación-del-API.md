@@ -1,4 +1,4 @@
-## Descripción y ejemplos de rutas del API
+## Rutas del API para clientes
 
 ### 1. Registrar usuario:
 
