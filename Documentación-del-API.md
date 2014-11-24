@@ -28,6 +28,8 @@ Esto devuelve un token que puede ser utilizado por el usuario para las demás ru
 
 ### 4. Crear incidente
 
+**POST** _/create-incident
+
 ### 5. Obtener lista de incidentes
 
 ### 6. Obtener lista de teléfonos
