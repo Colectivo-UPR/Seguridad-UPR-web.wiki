@@ -45,6 +45,7 @@ Esta ruta permite a los usuarios crear un incidente. Los parámetros requeridos 
 Esta ruta permite al cliente obtener la lista de incidentes creados por el usuario.
 
 **Ejemplo CURL**
+
     curl -X GET -H "Authorization: Token <token>" http://127.0.0.1:8000/incidents/
 
 ### 6. Obtener lista de teléfonos
