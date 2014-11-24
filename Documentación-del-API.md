@@ -25,3 +25,15 @@ Esto devuelve un token que puede ser utilizado por el usuario para las demás ru
 **Ejemplo Response**
     
     {"token": "token"}
+
+### 4. Crear incidente
+
+### 5. Obtener lista de incidentes
+
+### 6. Obtener lista de teléfonos
+
+### 7. Obtener lista de reportes
+
+
+
+### 5. Lista de 
