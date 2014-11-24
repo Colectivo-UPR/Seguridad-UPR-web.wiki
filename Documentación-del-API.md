@@ -12,7 +12,7 @@ En esta ruta se pueden crear usuarios con el método POST, los fields necesarios
 
 ### 2. Autenticación para API token
 
-**POST** to _/api-token-auth_
+**POST** _/api-token-auth_
 
 En esta ruta se puede recibir un token valido con el método POST, los necesarios son _username_, _password_. Donde el tipo de dato es strings.
 
