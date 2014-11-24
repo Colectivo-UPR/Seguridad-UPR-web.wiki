@@ -4,7 +4,7 @@
 
 **POST** _/register_
 
-En esta ruta se pueden crear usuarios con el método POST, los fields necesarios son _username_, _first\_name_, _last\_name_, _password_, _email_ y _telephone_. Donde el tipo de dato es strings.
+En esta ruta se pueden crear usuarios con el método POST, los parametros necesarios son _username_, _first\_name_, _last\_name_, _password_, _email_ y _telephone_. Donde el tipo de dato es strings.
 
 **Ejemplo CURL:**
 
@@ -14,7 +14,7 @@ En esta ruta se pueden crear usuarios con el método POST, los fields necesarios
 
 **POST** _/api-token-auth_
 
-En esta ruta se puede recibir un token valido con el método POST, los necesarios son _username_, _password_. Donde el tipo de dato es strings.
+En esta ruta se puede recibir un token valido con el método POST, los parametros necesarios son _username_, _password_. Donde el tipo de dato es strings.
 
 **Ejemplo CURL:**
 
