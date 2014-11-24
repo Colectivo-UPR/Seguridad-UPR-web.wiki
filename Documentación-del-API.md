@@ -1,8 +1,8 @@
 ## Descripción y ejemplos de rutas del API
 
-### 1. Registrar usuario en el server:
+### 1. Registrar usuario:
 
-**POST** to _/register_
+**POST** _/register_
 
 En esta ruta se pueden crear usuarios con el método POST, los fields necesarios son _username_, _first\_name_, _last\_name_, _password_, _email_ y _telephone_. Donde el tipo de dato es strings.
 
@@ -10,7 +10,7 @@ En esta ruta se pueden crear usuarios con el método POST, los fields necesarios
 
     curl -X POST -H "Content-Type: application/json" -d '{"username":"<nombre-usuario>","first_name":"    <nombre>","last_name":"<apellido>","password":"<password>","email":"<email>","telephone":"<telefono>"}' https://web.api.url:<apiport>/register
 
-### 2. Authenticar para recibir un token para un usuario
+### 2. Autenticación para API token
 
 **POST** to _/api-token-auth_
 
