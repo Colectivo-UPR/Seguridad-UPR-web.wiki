@@ -19,3 +19,7 @@ En esta ruta se puede recibir un token valido con el método POST, los parametro
 **Ejemplo CURL:**
 
     curl -X POST -H "Content-Type: application/json" -d '{"username":"<username>","password":"<password>"}' https://web.api.url:<apiport>/api-token-auth/
+
+Esto devuelve un token que puede ser utilizado por el usuario para las demás rutas que aparecerán a continuación,
+
+    {"token": "374ed0486dba559ff09a14936615806ede78a851"}
