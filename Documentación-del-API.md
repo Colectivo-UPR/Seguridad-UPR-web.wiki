@@ -23,4 +23,5 @@ En esta ruta se puede recibir un token valido con el método POST, los parametro
 Esto devuelve un token que puede ser utilizado por el usuario para las demás rutas que aparecerán a continuación,
 
 **Ejemplo Response**
+    
     {"token": "token"}
