@@ -34,6 +34,4 @@ Esto devuelve un token que puede ser utilizado por el usuario para las demás ru
 
 ### 7. Obtener lista de reportes
 
-
-
-### 5. Lista de 
+### 8. Obtener lista de servicios
