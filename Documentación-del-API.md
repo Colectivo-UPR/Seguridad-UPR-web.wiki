@@ -32,7 +32,9 @@ Esto devuelve un token que puede ser utilizado por el usuario para las demás ru
 
 Esta ruta permite a los usuarios crear un incidente. Los parámetros requeridos para crear un incidente son: _title_, _message_, _message_, _faculty_, _lat_, _lon_.
 
-** Ejemplo CURL **
+**Ejemplo CURL**
+
+    curl -X POST -H "Authorization: Token <token>"  -H "Content-Type: application/json" -d '{"title":"<titulo>", "message":"<mensaje>", "faculty":"<facultad>","lat":<latitud>, "lon":<longitud>}' https://web.api.url:<apiport>create-incident
 
     
 
