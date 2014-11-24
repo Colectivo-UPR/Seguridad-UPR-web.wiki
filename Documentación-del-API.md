@@ -48,7 +48,7 @@ Esta ruta permite al cliente obtener la lista de incidentes creados por el usuar
 
     curl -X GET -H "Authorization: Token <token>" http://127.0.0.1:8000/incidents/
 
-**GET** _/incidents/\<pk\>_
+**GET** _/incidents/\id\>_
 
 Esta ruta permite obtener un incidente dado su <id> en el url. El usuario solo podrá obtener la información si es el _owner_ del incidente.
 
