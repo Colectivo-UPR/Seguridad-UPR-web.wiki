@@ -6,7 +6,7 @@
 
 En esta ruta se pueden crear usuarios con el método POST, los parametros necesarios son _username_, _first\_name_, _last\_name_, _password_, _email_ y _telephone_. Donde el tipo de dato es strings.
 
-**Ejemplo CURL:**
+**Ejemplo CURL**
 
     curl -X POST -H "Content-Type: application/json" -d '{"username":"<nombre-usuario>","first_name":"    <nombre>","last_name":"<apellido>","password":"<password>","email":"<email>","telephone":"<telefono>"}' https://web.api.url:<apiport>/register
 
@@ -16,10 +16,11 @@ En esta ruta se pueden crear usuarios con el método POST, los parametros necesa
 
 En esta ruta se puede recibir un token valido con el método POST, los parametros necesarios son _username_, _password_. Donde el tipo de dato es strings.
 
-**Ejemplo CURL:**
+**Ejemplo CURL**
 
     curl -X POST -H "Content-Type: application/json" -d '{"username":"<username>","password":"<password>"}' https://web.api.url:<apiport>/api-token-auth/
 
 Esto devuelve un token que puede ser utilizado por el usuario para las demás rutas que aparecerán a continuación,
 
-    {"token": "374ed0486dba559ff09a14936615806ede78a851"}
+**Ejemplo Response**
+    {"token": "token"}
