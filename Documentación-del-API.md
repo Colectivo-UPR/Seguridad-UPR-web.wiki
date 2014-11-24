@@ -30,6 +30,12 @@ Esto devuelve un token que puede ser utilizado por el usuario para las demás ru
 
 **POST** _/create-incident_
 
+Esta ruta permite a los usuarios crear un incidente. Los parámetros requeridos para crear un incidente son: _title_, _message_, _message_, _faculty_, _lat_, _lon_.
+
+** Ejemplo CURL **
+
+    
+
 ### 5. Obtener lista de incidentes
 
 ### 6. Obtener lista de teléfonos
