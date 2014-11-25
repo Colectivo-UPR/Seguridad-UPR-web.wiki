@@ -58,6 +58,7 @@ Esta ruta permite al cliente obtener la lista de incidentes creados por el usuar
 Esta ruta permite al cliente obtener la lista de teléfonos.
 
 **Ejemplo CURL**
+
     curl -X GET -H "Authorization: Token <token>" https://web.api.url:<port>/phones/
 
 **Ejemplo Response**
@@ -69,6 +70,7 @@ Esta ruta permite al cliente obtener la lista de teléfonos.
 Esta ruta lista todos los reportes.
 
 **Ejemplo CURL**
+
     curl -X GET -H "Authorization: Token <token>" https://web.api.url:<port>/reports/
 
 **Ejemplo Response**
@@ -80,6 +82,7 @@ Esta ruta lista todos los reportes.
 Esta ruta devuelve todos los servicios de emergencia con su información.
 
 **Ejemplo CURL**
+
     curl -X GET -H "Authorization: Token <token> https://web.api.url:<port>/services/
 
 **Ejemplo Response**
@@ -89,6 +92,7 @@ Esta ruta devuelve todos los servicios de emergencia con su información.
 Esta ruta devuelve todas las alertas.
 
 **Ejemplo CURL**
+
     curl -X GET -H "Authorization: Token <token>" https://web.api.url:<port>/alerts/
 
 **Ejemplo Response**
