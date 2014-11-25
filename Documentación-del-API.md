@@ -8,7 +8,7 @@ En esta ruta se pueden crear usuarios con el método POST, los parametros necesa
 
 **Ejemplo CURL**
 
-    curl -X POST -H "Content-Type: application/json" -d '{"username":"<nombre-usuario>","first_name":"    <nombre>","last_name":"<apellido>","password":"<password>","email":"<email>","telephone":"<telefono>"}' https://web.api.url:<apiport>/register
+    curl -X POST -H "Content-Type: application/json" -d '{"username":"<nombre-usuario>","first_name":"    <nombre>","last_name":"<apellido>","password":"<password>","email":"<email>","telephone":"<telefono>"}' https://web.api.url:<port>/register
 
 ### 2. Autenticación para API token
 
@@ -18,7 +18,7 @@ En esta ruta se puede recibir un token valido con el método POST, los parametro
 
 **Ejemplo CURL**
 
-    curl -X POST -H "Content-Type: application/json" -d '{"username":"<username>","password":"<password>"}' https://web.api.url:<apiport>/api-token-auth/
+    curl -X POST -H "Content-Type: application/json" -d '{"username":"<username>","password":"<password>"}' https://web.api.url:<port>/api-token-auth/
 
 Esto devuelve un token que puede ser utilizado por el usuario para las demás rutas que aparecerán a continuación,
 
@@ -34,7 +34,7 @@ Esta ruta permite a los usuarios crear un incidente. Los parámetros requeridos 
 
 **Ejemplo CURL**
 
-    curl -X POST -H "Authorization: Token <token>"  -H "Content-Type: application/json" -d '{"title":"<titulo>", "message":"<mensaje>", "faculty":"<facultad>","lat":<latitud>, "lon":<longitud>}' https://web.api.url:<apiport>create-incident
+    curl -X POST -H "Authorization: Token <token>"  -H "Content-Type: application/json" -d '{"title":"<titulo>", "message":"<mensaje>", "faculty":"<facultad>","lat":<latitud>, "lon":<longitud>}' https://web.api.url:<port>create-incident
 
     
 
@@ -46,17 +46,38 @@ Esta ruta permite al cliente obtener la lista de incidentes creados por el usuar
 
 **Ejemplo CURL**
 
-    curl -X GET -H "Authorization: Token <token>" http://127.0.0.1:8000/incidents/
-
-**GET** _/incidents/\id\>_
-
-Esta ruta permite obtener un incidente dado su <id> en el url. El usuario solo podrá obtener la información si es el _owner_ del incidente.
-
-    curl -X GET -H "Authorization: Token <token>" http://127.0.0.1:8000/incidents/
-
+    curl -X GET -H "Authorization: Token <token>" https://web.api.url:<port>/incidents/
 
 ### 6. Obtener lista de teléfonos
 
+**GET** _/phones/_
+
+Esta ruta permite al cliente obtener la lista de teléfonos.
+
+**Ejemplo CURL**
+    curl -X GET -H "Authorization: Token <token>" https://web.api.url:<port>/phones/
+
 ### 7. Obtener lista de reportes
 
+**GET** _/reports/_
+
+Esta ruta lista todos los reportes.
+
+**Ejemplo CURL**
+    curl -X GET -H "Authorization: Token <token>" https://web.api.url:<port>/reports/
+
 ### 8. Obtener lista de servicios
+
+**GET** _/services/_
+
+Esta ruta devuelve todos los servicios de emergencia con su información.
+
+**Ejemplo CURL**
+    curl -X GET -H "Authorization: Token <token> https://web.api.url:<port>/services/
+
+### 9. Obtener lista de alertas
+
+Esta ruta devuelve todas las alertas.
+
+**Ejemplo CURL**
+    curl -X GET -H "Authorization: Token <token>" https://web.api.url:<port>/alerts/
