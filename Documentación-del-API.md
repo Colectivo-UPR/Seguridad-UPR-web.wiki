@@ -36,6 +36,7 @@ Esta ruta permite a los usuarios crear un incidente. Los parámetros requeridos 
 
     curl -X POST -H "Authorization: Token <token>"  -H "Content-Type: application/json" -d '{"title":"<titulo>", "message":"<mensaje>", "faculty":"<facultad>","lat":<latitud>, "lon":<longitud>}' https://web.api.url:<port>create-incident
 
+**Ejemplo Response**
     
 
 ### 5. Obtener lista de incidentes
@@ -48,6 +49,8 @@ Esta ruta permite al cliente obtener la lista de incidentes creados por el usuar
 
     curl -X GET -H "Authorization: Token <token>" https://web.api.url:<port>/incidents/
 
+**Ejemplo Response**
+
 ### 6. Obtener lista de teléfonos
 
 **GET** _/phones/_
@@ -56,6 +59,8 @@ Esta ruta permite al cliente obtener la lista de teléfonos.
 
 **Ejemplo CURL**
     curl -X GET -H "Authorization: Token <token>" https://web.api.url:<port>/phones/
+
+**Ejemplo Response**
 
 ### 7. Obtener lista de reportes
 
@@ -66,6 +71,8 @@ Esta ruta lista todos los reportes.
 **Ejemplo CURL**
     curl -X GET -H "Authorization: Token <token>" https://web.api.url:<port>/reports/
 
+**Ejemplo Response**
+
 ### 8. Obtener lista de servicios
 
 **GET** _/services/_
@@ -75,9 +82,13 @@ Esta ruta devuelve todos los servicios de emergencia con su información.
 **Ejemplo CURL**
     curl -X GET -H "Authorization: Token <token> https://web.api.url:<port>/services/
 
+**Ejemplo Response**
+
 ### 9. Obtener lista de alertas
 
 Esta ruta devuelve todas las alertas.
 
 **Ejemplo CURL**
     curl -X GET -H "Authorization: Token <token>" https://web.api.url:<port>/alerts/
+
+**Ejemplo Response**
