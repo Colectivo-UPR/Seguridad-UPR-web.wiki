@@ -63,7 +63,7 @@ Esta ruta permite al cliente obtener la lista de teléfonos.
 
 **Ejemplo Response**
 
-### 7. Obtener lista de reportes
+### 7.a Obtener lista de reportes
 
 **GET** _/reports/_
 
@@ -75,6 +75,11 @@ Esta ruta lista todos los reportes.
 
 **Ejemplo Response**
 
+### &.b Editar, Borrar una instancia de reporte.
+
+** GET, PUT, PATCH, DELETE ** _/edit-report/<#id>/_
+
+Utilizado para leer-editar-borrar una instancia que representa un reporte.
 ### 8. Obtener lista de servicios
 
 **GET** _/services/_
