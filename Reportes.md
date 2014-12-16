@@ -1,4 +1,4 @@
-### 7.a Obtener lista de reportes
+### 1. Obtener lista de reportes
 
 **GET** _/reports/_
 
@@ -10,7 +10,7 @@ Esta ruta lista todos los reportes.
 
 **Ejemplo Response**
 
-### 7.b Editar, Borrar una instancia de reporte.
+### 2. Editar, Borrar una instancia de reporte.
 
 **GET, PUT, PATCH, DELETE** _/edit-report/<#id reporte>/_
 
