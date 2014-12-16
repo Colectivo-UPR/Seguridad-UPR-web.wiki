@@ -1,29 +1,6 @@
 ## Rutas del API para clientes
 
-### 4. Crear incidente
 
-**POST** _/create-incident_
-
-Esta ruta permite a los usuarios crear un incidente. Los parámetros requeridos para crear un incidente son: _title_, _message_, _message_, _faculty_, _lat_, _lon_.
-
-**Ejemplo CURL**
-
-    curl -X POST -H "Authorization: Token <token>"  -H "Content-Type: application/json" -d '{"title":"<titulo>", "message":"<mensaje>", "faculty":"<facultad>","lat":<latitud>, "lon":<longitud>}' https://web.api.url:<port>create-incident
-
-**Ejemplo Response**
-    
-
-### 5. Obtener lista de incidentes
-
-**GET** _/incidents/_
-
-Esta ruta permite al cliente obtener la lista de incidentes creados por el usuario.
-
-**Ejemplo CURL**
-
-    curl -X GET -H "Authorization: Token <token>" https://web.api.url:<port>/incidents/
-
-**Ejemplo Response**
 
 ### 6.a Obtener lista de teléfonos
 
