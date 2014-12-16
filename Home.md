@@ -3,9 +3,9 @@ Documentación del API
 Rutas:
 
 1. [Autenticar con Token](https://github.com/Colectivo-UPR/Seguridad-UPR-web/wiki/Autenticar-con-Token)
-2. [Usuarios]()
-3. [Teléfonos]()
-4. [Alertas]()
-5. [Incidentes]()
-6. [Reportes]()
+2. [Usuarios](https://github.com/Colectivo-UPR/Seguridad-UPR-web/wiki/Usuarios)
+3. [Teléfonos](https://github.com/Colectivo-UPR/Seguridad-UPR-web/wiki/Telefonos)
+4. [Alertas](https://github.com/Colectivo-UPR/Seguridad-UPR-web/wiki/Alertas)
+5. [Incidentes](https://github.com/Colectivo-UPR/Seguridad-UPR-web/wiki/Incidentes)
+6. [Reportes](https://github.com/Colectivo-UPR/Seguridad-UPR-web/wiki/Reportes)
 
