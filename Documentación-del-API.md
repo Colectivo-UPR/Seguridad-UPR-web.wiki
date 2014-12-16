@@ -77,7 +77,7 @@ Esta ruta lista todos los reportes.
 
 ### 7.b Editar, Borrar una instancia de reporte.
 
-** GET, PUT, PATCH, DELETE ** _/edit-report/<#id>/_
+**GET, PUT, PATCH, DELETE** _/edit-report/<#id>/_
 
 Utilizado para leer-editar-borrar una instancia que representa un reporte.
 ### 8. Obtener lista de servicios
