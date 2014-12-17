@@ -11,7 +11,7 @@ Esta ruta devuelve todas las alertas.
 **Ejemplo Response**
 
 
-### 2. Crear una Alerta
+### 2. Crear una Alerta (Solo usuario admin)
 
 **POST:** _/create-alert/_
 
