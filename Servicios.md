@@ -20,6 +20,6 @@ En esta ruta se puede crear un servicio.
 
 ### 3. Editar un servicio (Solo usuario admin)
 
-**GET,PUT,PATCH,DELETE:** _/edit-service/<# service-id>_
+**GET,PUT,PATCH,DELETE:** _/edit-service/<# service-id>/_
 
 En esta ruta se puede modificar un servicio dado el id de la instancia.
