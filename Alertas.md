@@ -1,5 +1,7 @@
 ### 1. Obtener lista de alertas
 
+**GET** _/alerts/_
+
 Esta ruta devuelve todas las alertas.
 
 **Ejemplo CURL**
@@ -10,6 +12,8 @@ Esta ruta devuelve todas las alertas.
 
 
 ### 2. Crear una Alerta
+
+**POST** _/create-alert/_
 
 Esta ruta crea una Alerta
 
