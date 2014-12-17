@@ -6,4 +6,4 @@ En esta ruta se pueden crear usuarios con el método POST, los parametros necesa
 
 **Ejemplo CURL**
 
-    curl -X POST -H "Content-Type: application/json" -d '{"username":"<email>","first_name":"    <nombre>","last_name":"<apellido>","password":"<password>"}' https://web.api.url:<port>/register
+    curl -X POST -H "Content-Type: application/json" -d '{"username":"<email>","first_name":"<nombre>","last_name":"<apellido>","password":"<password>"}' https://web.api.url:<port>/register
