@@ -1,6 +1,6 @@
 ### 1. Obtener lista de alertas
 
-**GET** _/alerts/_
+**GET:** _/alerts/_
 
 Esta ruta devuelve todas las alertas.
 
@@ -13,7 +13,7 @@ Esta ruta devuelve todas las alertas.
 
 ### 2. Crear una Alerta
 
-**POST** _/create-alert/_
+**POST:** _/create-alert/_
 
 Esta ruta crea una Alerta
 
@@ -23,4 +23,4 @@ Esta ruta crea una Alerta
 
 ### 3. Editar una alerta
 
-**GET,POST,PUT,HEAD** _/edit-alert/<# id alerta>/_
+**GET,POST,PUT,HEAD:** _/edit-alert/<# id alerta>/_
