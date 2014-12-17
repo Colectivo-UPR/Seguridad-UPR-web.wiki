@@ -8,7 +8,7 @@ En esta ruta se pueden crear usuarios con el método POST, los parametros necesa
 
     curl -X POST -H "Content-Type: application/json" -d '{"username":"<email>","first_name":"<nombre>","last_name":"<apellido>","password":"<password>"}' https://web.api.url:<port>/register
 
-### 2. Editar usuario
+### 2. Editar usuario (Solo usuario admin)
 
 **GET,PUT,PATCH,DELETE:** _/edit-user/<#user id>/_
 
