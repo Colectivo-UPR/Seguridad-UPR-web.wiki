@@ -15,13 +15,16 @@ Esta ruta permite a los usuarios crear un incidente. Los parámetros requeridos 
 
 **GET** _/incidents/_
 
-Esta ruta permite al cliente obtener la lista de incidentes creados por el usuario. También se puede añadir al final del url el parametro de _ordering=incident\_date_ de esta forma se devuelve la lista de incidentes ordenada por fecha de incidente.
+Esta ruta permite al cliente obtener la lista de incidentes creados por el usuario.
 
-**Ejemplo CURL**
-
-    curl -X GET -H "Content-Type: application/json" -H "Authorizatiof48e1bdb3fcb2f8" 127.0.0.1:8000/incidents/?ordering=incident\_date\_
 **Ejemplo CURL**
 
     curl -X GET -H "Authorization: Token <token>" https://web.api.url:<port>/incidents/
 
 **Ejemplo Response**
+
+También se puede añadir al final del url el parametro de _ordering=incident\_date_ de esta forma se devuelve la lista de incidentes ordenada por fecha de incidente.
+
+**Ejemplo CURL**
+
+    curl -X GET -H "Content-Type: application/json" -H "Authorization: Token <token>" 127.0.0.1:8000/incidents/?ordering=incident_date
