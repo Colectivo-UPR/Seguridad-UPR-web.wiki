@@ -80,11 +80,13 @@ Esta ruta permite al cliente obtener la lista de incidentes creados por el usuar
 
 #### 2.b Incidentes ordenados.
 
+**GET:** _/incidents/?ordering=-incident\_date_
+
 También se puede añadir al final del url el parametro de _ordering=incident\_date_ de esta forma se devuelve la lista de incidentes ordenada por fecha de incidente.
 
 **Ejemplo CURL**
 
-    curl -X GET -H "Content-Type: application/json" -H "Authorization: Token <token>" 127.0.0.1:8000/incidents/?ordering=incident_date
+    curl -X GET -H "Content-Type: application/json" -H "Authorization: Token <token>" 127.0.0.1:8000/incidents/?ordering=-incident_date
 
 **Ejemplo Response**
 
@@ -94,12 +96,23 @@ También se puede añadir al final del url el parametro de _ordering=incident\_d
     "previous": null,
     "results": [
         {
-            "id": 3,
+            "id": 4,
+            "owner": "colectivo@upr.edu",
+            "title": "Robo en CCOM",
+            "pub_date": "2014-12-17T21:47:15.844Z",
+            "incident_date": "2014-12-17T02:43:30Z",
+            "message": "Asalto",
+            "faculty": "Ciencia de Computos",
+            "lat": 18.407633,
+            "lon": -66.046349
+        },
+        {
+            "id": 1,
             "owner": "colectivo@upr.edu",
             "title": "Robo en Ciencia de Computos",
-            "pub_date": "2014-12-11T09:22:28.170Z",
-            "incident_date": "2014-11-25T02:43:30Z",
-            "message": "Robate este! otro este tambien",
+            "pub_date": "2014-12-11T09:19:58.734Z",
+            "incident_date": "2014-11-25T02:43:30.540Z",
+            "message": "Robate este!",
             "faculty": "Ciencia de Computos",
             "lat": 18.407633,
             "lon": 66.044355
@@ -116,26 +129,15 @@ También se puede añadir al final del url el parametro de _ordering=incident\_d
             "lon": 66.044355
         },
         {
-            "id": 1,
+            "id": 3,
             "owner": "colectivo@upr.edu",
             "title": "Robo en Ciencia de Computos",
-            "pub_date": "2014-12-11T09:19:58.734Z",
-            "incident_date": "2014-11-25T02:43:30.540Z",
-            "message": "Robate este!",
+            "pub_date": "2014-12-11T09:22:28.170Z",
+            "incident_date": "2014-11-25T02:43:30Z",
+            "message": "Robate este! otro este tambien",
             "faculty": "Ciencia de Computos",
             "lat": 18.407633,
             "lon": 66.044355
-        },
-        {
-            "id": 4,
-            "owner": "colectivo@upr.edu",
-            "title": "Robo en CCOM",
-            "pub_date": "2014-12-17T21:47:15.844Z",
-            "incident_date": "2014-12-17T02:43:30Z",
-            "message": "Asalto",
-            "faculty": "Ciencia de Computos",
-            "lat": 18.407633,
-            "lon": -66.046349
         }
     ]
 }
