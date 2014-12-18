@@ -14,6 +14,8 @@ Esta ruta permite a los usuarios crear un incidente. Los parámetros requeridos 
 
 ### 2. Obtener lista de incidentes
 
+## 2.a Incidentes sin ordenar
+
 **GET** _/incidents/_
 
 Esta ruta permite al cliente obtener la lista de incidentes creados por el usuario.
@@ -75,6 +77,8 @@ Esta ruta permite al cliente obtener la lista de incidentes creados por el usuar
         }
     ]
 }
+
+## 2.b Incidentes ordenados.
 
 También se puede añadir al final del url el parametro de _ordering=incident\_date_ de esta forma se devuelve la lista de incidentes ordenada por fecha de incidente.
 
