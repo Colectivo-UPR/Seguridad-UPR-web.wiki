@@ -141,3 +141,13 @@ También se puede añadir al final del url el parametro de _ordering=incident\_d
         }
     ]
 }
+
+#### 2.c Incidentes solo una instancia
+
+**GET:** _/incidents/<incident id>
+
+En esta ruta se puede obtener una instancia de incidente, identificada por su <incident id>
+
+**Ejemplo CURL**
+
+    curl -X GET -H "Authorization: Token <token>" https://web.api.url:<port>/incidents/1
