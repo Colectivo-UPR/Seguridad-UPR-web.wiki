@@ -36,9 +36,12 @@ En esta ruta se puede obtener la lista de usuarios que son staff
 
 **Ejemplo Response**
 
-    {"count": 2, "next": null, "previous": null, "results": 
-    [{"id": 3, "email": "staff1@gmail.com", "first_name": null, "last_name": null, "password": "pbkdf2_sha256$12000$ehGTDu5p3MpS$hEGsLJHiE/JosyRP8ea0J8OL1kk9hUEXSQHgQrv17/A="},
-    {"id": 4, "email": "staff2@gmail.com", "first_name": null, "last_name": null, "password": "pbkdf2_sha256$12000$G07kz0Dd71CQ$pgH6UWXYfQvs577gU3KJakPs9sJD/qdiBOB0gipH/SY="}]
+    {
+    "count": 2, "next": null, "previous": null, "results": 
+    [
+    {"id": 3, "email": "staff1@gmail.com", "first_name": null, "last_name": null, "password": "pbkdf2_sha256$12000$ehGTDu5p3MpS$hEGsLJHiE/JosyRP8ea0J8OL1kk9hUEXSQHgQrv17/A="},
+    {"id": 4, "email": "staff2@gmail.com", "first_name": null, "last_name": null, "password": "pbkdf2_sha256$12000$G07kz0Dd71CQ$pgH6UWXYfQvs577gU3KJakPs9sJD/qdiBOB0gipH/SY="}
+    ]
     }
 
 ### 4. Editar usuarios staff (Solo usuario admin)
