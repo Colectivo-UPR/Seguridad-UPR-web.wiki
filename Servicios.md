@@ -12,7 +12,7 @@ Esta ruta devuelve todos los servicios de emergencia con su información.
 
 ### 2. Crear un servicio (Solo usuario admin)
 
-**POST:** _/create-service/
+**POST:** _/create-service/_
 
 En esta ruta se puede crear un servicio.
 
