@@ -20,6 +20,11 @@ En esta ruta se puede crear un servicio.
     
     curl -X POST -H "Content-Type: application/json" -H "Authorization: Token <token>" -d '{"name":"Cuartel Río Piedras","telephone":"7877650841"}' server.ip.addrs.com:#port/create-service/
 
+
+**Ejemplo Response**
+
+    {"id": 2, "name": "Cuartel R\u00edo Piedras", "telephone": "7877650841"}
+
 ### 3. Editar un servicio (Solo usuario admin)
 
 **GET,PUT,PATCH,DELETE:** _/edit-service/<# service-id>/_
