@@ -17,6 +17,7 @@ Esta ruta devuelve todos los servicios de emergencia con su información.
 En esta ruta se puede crear un servicio.
 
 **Ejemplo CURL**
+    curl -X POST -H "Content-Type: application/json" -H "Authorization: Token <token>" -d '{"name":"Cuartel Río Piedras","telephone":"7877650841"}' server.ip.addrs.com:#port/create-service/
 
 ### 3. Editar un servicio (Solo usuario admin)
 
