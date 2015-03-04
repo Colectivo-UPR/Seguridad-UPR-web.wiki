@@ -67,3 +67,16 @@ En esta ruta se puede crear un servicio.
 **GET,PUT,PATCH,DELETE:** _/edit-service/<# service-id>/_
 
 En esta ruta se puede modificar un servicio dado el id de la instancia.
+
+** Ejemplo Curl **
+En este ejemplo editamos el servicio con id=2
+
+    curl -X PUT -H "Content-Type: application/json" -H "Authorization: Token <token>" -d '{"name":"Policía Río Piedras","telephone":"7877650841"}' http://www.example.com:8080/edit-service/2/
+
+** Ejemplo de Response **
+
+    {
+    "id": 2,
+    "name": "Policía Río Piedras",
+    "telephone": "7877650841"
+    }
