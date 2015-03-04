@@ -56,7 +56,11 @@ En esta ruta se puede crear un servicio.
 
 **Ejemplo Response**
 
-    {"id": 2, "name": "Cuartel R\u00edo Piedras", "telephone": "7877650841"}
+    {
+    "id": 2,
+    "name": "Cuartel Río Piedras",
+    "telephone": "7877650841"
+}
 
 ### 3. Editar un servicio (Solo usuario admin)
 
