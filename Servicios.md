@@ -10,6 +10,39 @@ Esta ruta devuelve todos los servicios de emergencia con su información.
 
 **Ejemplo Response**
 
+    {
+    "count": 5,
+    "next": null,
+    "previous": null,
+    "results": [
+        {
+            "id": 1,
+            "name": "Cuartel Río Piedras",
+            "telephone": "7872124565"
+        },
+        {
+            "id": 2,
+            "name": "Cuartel Río Piedras",
+            "telephone": "7877650841"
+        },
+        {
+            "id": 3,
+            "name": "Test",
+            "telephone": "1234567890"
+        },
+        {
+            "id": 4,
+            "name": "Testn",
+            "telephone": "1234567890"
+        },
+        {
+            "id": 5,
+            "name": "Testnth",
+            "telephone": "1112223333"
+        }
+    ]
+}
+
 ### 2. Crear un servicio (Solo usuario admin)
 
 **POST:** _/create-service/_
