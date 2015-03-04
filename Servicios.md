@@ -60,7 +60,7 @@ En esta ruta se puede crear un servicio.
     "id": 2,
     "name": "Cuartel Río Piedras",
     "telephone": "7877650841"
-}
+    }
 
 ### 3. Editar un servicio (Solo usuario admin)
 
