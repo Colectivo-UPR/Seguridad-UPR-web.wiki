@@ -46,7 +46,7 @@ En esta ruta se puede obtener la lista de usuarios que son staff
 
 ### 4. Editar usuarios staff (Solo usuario admin)
 
-**GET,PUT,PATCH,DELETE:** _/edit-staff-users/<#user id>/_
+**GET,PUT,PATCH,DELETE:** _/edit-staff-user/<#user id>/_
 
 Esta ruta dado un #id de usuario se puede modificar una instancia de usuario. Solo un usuario administrador puede acceder esta ruta.
 
