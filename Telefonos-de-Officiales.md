@@ -1,6 +1,8 @@
-GET Official Phones
+Ruta para ver los telefonos asignados a oficiales
 
-curl -X GET -H "Authorization: Token abee59a699ebbe5f81b9b682034458546e0783ba" 127.0.0.1:8080/official-phones
+*GET* Official Phones
+
+    curl -X GET -H "Authorization: Token <token>" server.ip.address:8080/official-phones
 
 GET Official Phones
 
