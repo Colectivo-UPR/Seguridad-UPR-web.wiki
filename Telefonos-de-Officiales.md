@@ -4,13 +4,16 @@ Ruta para ver los telefonos asignados a oficiales
 
     curl -X GET -H "Authorization: Token <token>" server.ip.address:8080/official-phones
 
-Ruta para crear telefonos de oficiales, se requiere un #id de oficial que es un id de un usuario en nuestra base de datos y un número de telefono.
 
-**GET,PUT,PATCH,DELETE**: 
+###2. Ruta para modificar un telefono de oficial
+ 
+Ruta para modificar teléfonos de oficiales, se requiere un #id de oficial que es un id de un usuario en nuestra base de datos y un número de telefono.
+
+**GET,PUT,PATCH,DELETE**: */edit-official-phone/<#id-official-phones>/ * 
 
 Ejemplo Curl
 
-    curl -X GET -H "Authorization: Token <Token>" server.ip.address:8080/edit-official-phone/#id-official-phones/ 
+    curl -X GET -H "Authorization: Token <Token>" server.ip.address:8080/edit-official-phone/<#id-official-phones>/ 
 
 Edit Official Phones
 
