@@ -1,6 +1,6 @@
 Ruta para ver los telefonos asignados a oficiales
 
-**GET** Official Phones
+**GET**: _/official-phones_
 
     curl -X GET -H "Authorization: Token <token>" server.ip.address:8080/official-phones
 
