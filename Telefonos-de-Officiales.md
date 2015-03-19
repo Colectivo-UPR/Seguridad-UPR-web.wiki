@@ -23,4 +23,5 @@ Edit Official Phones
 Ruta para crear teléfonos de oficiales, se requiere un #id de oficial que es un id de un usuario en nuestra base de datos y un número de telefono.
 
 **POST** */create-official-phone*
+    
     curl -X POST -H "Content-Type: application/json" -H "Authorization: Token <token>" -d '{"official":3 ,"phone_number":"7877650841"}' server.ip.address:8080/create-official-phone
