@@ -9,7 +9,7 @@ Ruta para ver los telefonos asignados a oficiales
  
 Ruta para modificar teléfonos de oficiales, se requiere un #id de oficial que es un id de un usuario en nuestra base de datos y un número de telefono.
 
-**GET,PUT,PATCH,DELETE**: */edit-official-phone/<#id-official-phones>/ * 
+**GET,PUT,PATCH,DELETE**: _/edit-official-phone/<#id-official-phones>/_
 
 Ejemplo Curl
 
