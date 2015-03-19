@@ -8,4 +8,5 @@ Rutas:
 4. [Alertas](https://github.com/Colectivo-UPR/Seguridad-UPR-web/wiki/Alertas)
 5. [Incidentes](https://github.com/Colectivo-UPR/Seguridad-UPR-web/wiki/Incidentes)
 6. [Reportes](https://github.com/Colectivo-UPR/Seguridad-UPR-web/wiki/Reportes)
+7. [Telefonos Official] (https://github.com/Colectivo-UPR/Seguridad-UPR-web/wiki/TelOff)
 
