@@ -8,6 +8,8 @@ _/rest-auth/registration/  **(POST)**_
 
 > **Note:** password length must be greater than 6.
 
+#####Response
+
 ___
 
 # Login
