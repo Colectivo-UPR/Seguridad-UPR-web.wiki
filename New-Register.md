@@ -1,6 +1,6 @@
 ### Registration
 
-_/rest-auth/registration/ *(POST)*_
+_/rest-auth/registration/_ *(POST)*
 
 * email
 * password1
