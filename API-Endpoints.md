@@ -12,8 +12,6 @@ _/rest-auth/registration/  **(POST)**_
 
 This end-point will return a user object with email,username,first_name,"last_name" fields.
 
-_**JSON**_
-
     {
     "username": "",
     "email": "email@example.com",
