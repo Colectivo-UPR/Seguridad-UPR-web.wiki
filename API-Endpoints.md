@@ -6,9 +6,20 @@ _/rest-auth/registration/  **(POST)**_
 * password1 (string)
 * password2 (string)
 
-> Note* password length must be greater than 6.
+> Note: password length must be greater than 6.
 
 #####Response
+
+This end-point will return a user object with email,username,first_name,"last_name" fields.
+
+_**JSON**_
+
+    {
+    "username": "",
+    "email": "email@example.com",
+    "first_name": null,
+    "last_name": null
+    }
 
 ___
 
