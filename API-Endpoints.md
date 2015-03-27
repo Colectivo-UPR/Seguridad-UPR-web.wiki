@@ -1,4 +1,4 @@
-### New Registration
+# New Registration
 
 _/rest-auth/registration/  **(POST)**_
 
@@ -10,7 +10,7 @@ _/rest-auth/registration/  **(POST)**_
 
 ___
 
-### Login
+# Login
 
 _/rest-auth/login/ **(POST)**_
 
