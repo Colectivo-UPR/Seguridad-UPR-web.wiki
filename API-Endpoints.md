@@ -6,7 +6,7 @@ _/rest-auth/registration/  **(POST)**_
 * password1 (string)
 * password2 (string)
 
-> password length must be greater than 6.
+> **Note:** password length must be greater than 6.
 
 
 ### Logout
