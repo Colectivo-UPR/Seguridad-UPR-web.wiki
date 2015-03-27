@@ -8,8 +8,9 @@ _/rest-auth/registration/  **(POST)**_
 
 > **Note:** password length must be greater than 6.
 
+___
 
-### Logout
+### Login
 
 _/rest-auth/login/ **(POST)**_
 
