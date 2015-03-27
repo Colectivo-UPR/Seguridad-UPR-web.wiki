@@ -8,7 +8,7 @@ _/rest-auth/registration/  **(POST)**_
 
 > Note: password length must be greater than 6.
 
-#####Response
+####Response
 
 This end-point will return a user object with email,username,first_name,"last_name" fields.
 
