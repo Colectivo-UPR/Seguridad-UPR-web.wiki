@@ -10,7 +10,7 @@ _/rest-auth/registration/  **(POST)**_
 
 ####Response
 
-This end-point will return a user object with email,username,first_name,"last_name" fields.
+This end-point will return a user object with email,username,first_name, last_name fields.
 
     {
     "username": "",
@@ -27,3 +27,12 @@ _/rest-auth/login/ **(POST)**_
 
 * username (string)
 * password (string)
+
+####Response
+
+This endpoint will return the key of the user, that's the token of the user.
+
+    {
+    "key": "token"
+    }
+
