@@ -1,5 +1,5 @@
 ### 1. Asignar permisos de staff a usuario (Solo Director Web)
-**POST:** */staff-permissions/<user_email>/*
+**POST:** _/staff-permissions/\<user\_email\>/_
 
 
 ### 2. Obtener lista de usuarios staff
