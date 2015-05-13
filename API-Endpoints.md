@@ -36,3 +36,13 @@ This endpoint will return the key of the user, that's the token of the user.
     "key": "token"
     }
 
+# Password Reset
+
+This endpoint allows user to change their password
+
+_/rest-auth/password/reset/ **(POST)**_
+
+ * email (string)
+
+Ejemplo CURL
+    curl -X POST -H "Content-Type: application/json" -d '{"email": <email>}' api.url.com/rest-auth/password/reset/
