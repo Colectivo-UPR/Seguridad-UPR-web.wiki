@@ -44,5 +44,29 @@ The next commands where executed from the home directory of the user that would 
 
 `pip install -r requirements.txt`
 
-### Setup project database
+### Setting up project database
 
+####If not running start mysql (root required) 
+
+`/etc/init.d/mysqld start`
+
+####Setup mysql to start on boot (root required)
+
+`chkconfig mysqld on`
+
+####Login to mysql as root
+I'm assuming you already have a mysql root password.
+
+`mysql -u root -p`
+
+####Create the database
+
+`CREATE DATABASE dbname;`
+
+####Create the user
+
+`CREATE USER username;`
+
+####Grant all privileges on the database
+
+`GRANT ALL ON dbname.* TO 'dbuser'@'localhost' IDENTIFIED BY 'password';`
